@@ -1,0 +1,14 @@
+{
+  "name": "tradesperson",
+  "description": "Draft customer estimates, inspection reports, scopes of work, and customer emails across plumbing, electrical, and HVAC",
+  "version": "1.0.0",
+  "author": {
+    "name": "The AI Career Lab",
+    "email": "alex.lowe@synviapro.com"
+  },
+  "homepage": "https://theaicareerlab.com/professions/tradesperson",
+  "repository": "https://github.com/alexclowe/awesome-claude-cowork-plugins",
+  "license": "MIT",
+  "keywords": ["trades", "plumbing", "electrical", "hvac", "contractor"],
+  "category": "trades"
+}

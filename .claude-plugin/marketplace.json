@@ -1,0 +1,262 @@
+{
+  "name": "awesome-claude-cowork-plugins",
+  "description": "Profession-specific Claude plugins from The AI Career Lab — skills and commands that turn Claude into a daily co-worker for 40+ careers.",
+  "owner": {
+    "name": "The AI Career Lab",
+    "email": "alex.lowe@synviapro.com"
+  },
+  "plugins": [
+    {
+      "name": "ai-compliance-officer",
+      "source": "./ai-compliance-officer",
+      "description": "Audit AI systems, generate compliance docs, track regulatory change, and evaluate autonomous agents",
+      "category": "compliance"
+    },
+    {
+      "name": "attorney",
+      "source": "./attorney",
+      "description": "Draft memos, demand letters, contracts, motions, deposition summaries, case timelines, and AI risk memos",
+      "category": "legal"
+    },
+    {
+      "name": "bookkeeper",
+      "source": "./bookkeeper",
+      "description": "Draft financial summaries, prepare reconciliation reports, and generate client communications",
+      "category": "financial"
+    },
+    {
+      "name": "chiropractor",
+      "source": "./chiropractor",
+      "description": "Chart SOAP notes, draft medical necessity letters, and generate practice marketing content",
+      "category": "healthcare"
+    },
+    {
+      "name": "community-manager",
+      "source": "./community-manager",
+      "description": "Moderate communities, onboard members, surface sentiment trends, and run event workflows",
+      "category": "business"
+    },
+    {
+      "name": "construction-pm",
+      "source": "./construction-pm",
+      "description": "Create project estimates, change orders, progress reports, and RFI responses for construction project management",
+      "category": "trades"
+    },
+    {
+      "name": "copywriter",
+      "source": "./copywriter",
+      "description": "Capture client voice, generate variations, gate output through approval workflows, stay employed in the AI era",
+      "category": "design"
+    },
+    {
+      "name": "data-scientist",
+      "source": "./data-scientist",
+      "description": "Design experiments, profile datasets, build models, and audit them for bias before shipping",
+      "category": "tech"
+    },
+    {
+      "name": "dental-hygienist",
+      "source": "./dental-hygienist",
+      "description": "Document periodontal findings, write insurance narratives, and create patient education materials",
+      "category": "healthcare"
+    },
+    {
+      "name": "designer",
+      "source": "./designer",
+      "description": "Build AI-augmented design systems, critique designs, batch iterations, and ship dev-ready handoff specs",
+      "category": "design"
+    },
+    {
+      "name": "dietitian",
+      "source": "./dietitian",
+      "description": "Generate nutrition assessments, meal plans, progress notes, and client education materials for dietitians",
+      "category": "wellness"
+    },
+    {
+      "name": "esg-sustainability-analyst",
+      "source": "./esg-sustainability-analyst",
+      "description": "Extract ESG data, score risk, draft disclosures, and benchmark sustainability performance",
+      "category": "compliance"
+    },
+    {
+      "name": "event-planner",
+      "source": "./event-planner",
+      "description": "Create event proposals, vendor outreach, day-of timelines, and client updates for event planning",
+      "category": "events"
+    },
+    {
+      "name": "executive-assistant",
+      "source": "./executive-assistant",
+      "description": "Triage inboxes, prep meetings, and draft follow-ups that keep executives moving",
+      "category": "business"
+    },
+    {
+      "name": "financial-advisor",
+      "source": "./financial-advisor",
+      "description": "Plan summaries, portfolio reviews, tax-loss harvesting, ESG screens, regulatory tracking, and multi-jurisdiction tax",
+      "category": "financial"
+    },
+    {
+      "name": "healthcare-compliance-officer",
+      "source": "./healthcare-compliance-officer",
+      "description": "Validate AI medical devices, manage PCCPs, monitor adverse events, and stay aligned with FDA QSR",
+      "category": "healthcare"
+    },
+    {
+      "name": "hr-manager",
+      "source": "./hr-manager",
+      "description": "Write job descriptions, draft policies, run RTO and severance comms, audit reviews and JDs for bias",
+      "category": "business"
+    },
+    {
+      "name": "insurance-agent",
+      "source": "./insurance-agent",
+      "description": "Summarize policies, draft renewal letters, and generate claims documentation",
+      "category": "financial"
+    },
+    {
+      "name": "interior-designer",
+      "source": "./interior-designer",
+      "description": "Write project proposals, draft spec sheets, and create client presentations",
+      "category": "design"
+    },
+    {
+      "name": "litigation-paralegal",
+      "source": "./litigation-paralegal",
+      "description": "Summarize depositions, build case timelines, draft motions, and manage discovery holds",
+      "category": "legal"
+    },
+    {
+      "name": "management-consultant",
+      "source": "./management-consultant",
+      "description": "Draft client proposals, write executive summaries, and turn meetings into action plans",
+      "category": "business"
+    },
+    {
+      "name": "mortgage-broker",
+      "source": "./mortgage-broker",
+      "description": "Generate rate comparisons, draft pre-approval letters, and create client communications for mortgage lending",
+      "category": "financial"
+    },
+    {
+      "name": "nurse",
+      "source": "./nurse",
+      "description": "Draft nursing notes, create shift handoffs, build care plans, and generate patient education materials",
+      "category": "healthcare"
+    },
+    {
+      "name": "occupational-therapist",
+      "source": "./occupational-therapist",
+      "description": "Draft SOAP notes, treatment plans, progress reports, and home exercise programs for occupational therapy",
+      "category": "healthcare"
+    },
+    {
+      "name": "optometrist",
+      "source": "./optometrist",
+      "description": "Document eye exams, draft referral letters, create patient education materials, and write insurance narratives",
+      "category": "healthcare"
+    },
+    {
+      "name": "paralegal",
+      "source": "./paralegal",
+      "description": "Draft legal documents, summarize cases, and write client correspondence",
+      "category": "legal"
+    },
+    {
+      "name": "personal-trainer",
+      "source": "./personal-trainer",
+      "description": "Build workout programs, write nutrition plans, and generate client reports",
+      "category": "wellness"
+    },
+    {
+      "name": "pharmacist",
+      "source": "./pharmacist",
+      "description": "Review drug interactions, check dosing protocols, and draft patient counseling notes",
+      "category": "healthcare"
+    },
+    {
+      "name": "photographer",
+      "source": "./photographer",
+      "description": "Create client proposals, shot lists, album descriptions, and marketing emails for photography businesses",
+      "category": "design"
+    },
+    {
+      "name": "physical-therapist",
+      "source": "./physical-therapist",
+      "description": "Draft SOAP notes, build exercise programs, and write insurance appeal letters",
+      "category": "healthcare"
+    },
+    {
+      "name": "product-manager-ai",
+      "source": "./product-manager-ai",
+      "description": "Spec AI features, evaluate regulatory risk, plan staged rollouts, and turn user feedback into the next sprint",
+      "category": "business"
+    },
+    {
+      "name": "prompt-engineer",
+      "source": "./prompt-engineer",
+      "description": "Build evals, A/B test prompts, audit skills, and benchmark LLM outputs at production quality",
+      "category": "tech"
+    },
+    {
+      "name": "property-manager",
+      "source": "./property-manager",
+      "description": "Draft tenant notices, board reports, vendor emails, and budget narratives for property management",
+      "category": "real-estate"
+    },
+    {
+      "name": "real-estate",
+      "source": "./real-estate",
+      "description": "Write listing descriptions, draft client emails, and create market analysis narratives",
+      "category": "real-estate"
+    },
+    {
+      "name": "recruiter",
+      "source": "./recruiter",
+      "description": "Write job descriptions, draft outreach, screen for ghost jobs and AI-written resumes",
+      "category": "business"
+    },
+    {
+      "name": "sales-rep",
+      "source": "./sales-rep",
+      "description": "Research prospects, draft follow-up sequences, build call-prep briefs, and generate sales proposals",
+      "category": "business"
+    },
+    {
+      "name": "social-media-manager",
+      "source": "./social-media-manager",
+      "description": "Captions, calendars, video scripts, visual briefs, and cross-platform adaptation for social media managers",
+      "category": "business"
+    },
+    {
+      "name": "speech-language-pathologist",
+      "source": "./speech-language-pathologist",
+      "description": "Draft therapy notes, write IEP goals, and generate progress reports and therapy materials",
+      "category": "healthcare"
+    },
+    {
+      "name": "teacher",
+      "source": "./teacher",
+      "description": "Lesson plans, rubrics, parent communications, plus FERPA/COPPA AI guardrails, AI ethics briefs, and exam-integrity review",
+      "category": "education"
+    },
+    {
+      "name": "therapist",
+      "source": "./therapist",
+      "description": "Draft session notes, build treatment plans, run HIPAA checks, aggregate outcome measures, and version treatment plans",
+      "category": "healthcare"
+    },
+    {
+      "name": "tradesperson",
+      "source": "./tradesperson",
+      "description": "Draft customer estimates, inspection reports, scopes of work, and customer emails across plumbing, electrical, and HVAC",
+      "category": "trades"
+    },
+    {
+      "name": "veterinarian",
+      "source": "./veterinarian",
+      "description": "Draft SOAP notes, write discharge summaries, and generate client communications",
+      "category": "healthcare"
+    }
+  ]
+}
